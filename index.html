@@ -116,6 +116,14 @@
   }
   @media (max-width: 860px) { .hero-notif { left: -20px; width: 260px; } }
 
+  /* ---------- story ---------- */
+  .story { margin: 8px 0 0; padding: 34px 40px; }
+  .story blockquote { margin: 0; padding-left: 22px; border-left: 3px solid var(--green); }
+  .story blockquote p { font-size: clamp(20px, 2.6vw, 26px); line-height: 1.4; font-weight: 600; color: #fff; margin: 0 0 12px; }
+  .story blockquote footer { font: 600 14px/1 var(--mono); letter-spacing: .08em; color: var(--green); border: 0; }
+  .story-text { margin: 22px 0 0; color: #c3cbdb; font-size: 17px; max-width: 760px; }
+  @media (max-width: 600px) { .story { padding: 26px 22px; } }
+
   /* ---------- sections ---------- */
   .grid { display: grid; grid-template-columns: 1fr 320px; gap: 28px; padding: 20px 0 60px; }
   @media (max-width: 960px) { .grid { grid-template-columns: 1fr; } }
@@ -238,6 +246,15 @@
       <img class="hero-notif" src="img/notification.jpg" width="680" height="180" alt="Persistent notification: MIDI Router active, channel 1, 1 in → 1 out">
     </div>
   </div>
+
+  <section id="story" class="card story">
+    <p class="label" data-i18n="story.label">Why it exists</p>
+    <blockquote>
+      <p data-i18n="story.quote">“I needed to control all my synths and samplers from a single MIDI keyboard, and switch channels mid-performance to jump between sounds exactly when I needed them.”</p>
+      <footer>— Serxio</footer>
+    </blockquote>
+    <p class="story-text" data-i18n="story.text">MIDI Router Pro is the answer to that. Built for musicians and producers: connect your keyboards, controllers and synths over USB or Bluetooth, choose where every note goes, and focus on playing.</p>
+  </section>
 
   <div class="grid">
     <div>
@@ -421,7 +438,10 @@
     'side.support': 'Apoyo',
     'side.supportText': 'MIDI Router Pro es gratis y está hecha en ratos libres. Si te salva un bolo, un café ayuda a seguir.',
     'side.issues': 'Informa de un fallo o sugiere una función',
-    'footer.note': 'Sin relación con las marcas de hardware que aparecen.'
+    'footer.note': 'Sin relación con las marcas de hardware que aparecen.',
+    'story.label': 'Por qué existe',
+    'story.quote': '«Necesitaba controlar todos mis sintetizadores y samplers desde un único teclado MIDI, y poder cambiar de canal en pleno directo para pasar de un sonido a otro en el momento justo.»',
+    'story.text': 'MIDI Router Pro es la respuesta a ese problema. Pensada para músicos y productores: conecta tus teclados, controladores y sintes por USB o Bluetooth, elige a dónde va cada nota y céntrate en tocar.'
   };
 
   // English text is the markup itself; keep a copy so we can switch back.
