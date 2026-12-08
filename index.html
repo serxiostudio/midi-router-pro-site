@@ -239,7 +239,7 @@
           <span data-i18n="cta.kofi">Buy me a coffee</span>
         </a>
       </div>
-      <p class="fine"><span data-i18n="cta.fine">Android 6.0 or newer · USB MIDI via OTG · Version</span> <span class="js-version">1.1</span></p>
+      <p class="fine"><span data-i18n="cta.fine">Android 6.0 or newer · USB MIDI via OTG · Version</span> <span class="js-version">1.2</span></p>
     </div>
     <div class="hero-shot">
       <div class="phone"><img src="img/dashboard.jpg" width="540" height="1080" alt="MIDI Router Pro main screen: engine running, target channel 1, traffic monitor showing notes"></div>
@@ -302,7 +302,7 @@
         <p class="label" data-i18n="install.label">Install</p>
         <h2 data-i18n="install.title">Up and running in two minutes</h2>
         <ol class="steps">
-          <li data-i18n-html="install.s1">Download <code class="js-apkname">MIDI-Router-Pro-v1.1.apk</code> on your phone.</li>
+          <li data-i18n-html="install.s1">Download <code class="js-apkname">MIDI-Router-Pro-v1.2.apk</code> on your phone.</li>
           <li data-i18n="install.s2">Open it. Android will ask you to allow installs from your browser or file manager — allow it for this install.</li>
           <li data-i18n="install.s3">Connect your MIDI gear with a USB OTG cable or hub (or pair it over Bluetooth MIDI first).</li>
           <li data-i18n="install.s4">Open the app, tap the gear icon and switch on the inputs and destinations you want.</li>
@@ -329,7 +329,7 @@
             <span data-i18n="cta.download">Download APK</span>
           </a>
           <ul class="spec" style="margin-top:16px">
-            <li><span data-i18n="spec.version">Version</span><span class="js-version">1.1</span></li>
+            <li><span data-i18n="spec.version">Version</span><span class="js-version">1.2</span></li>
             <li><span data-i18n="spec.android">Android</span><span>6.0+</span></li>
             <li><span data-i18n="spec.conn">Connections</span><span>USB · BLE</span></li>
             <li><span data-i18n="spec.price">Price</span><span data-i18n="spec.free">Free</span></li>
@@ -358,7 +358,7 @@
 
 <script>
   // Current release: update these two lines when publishing a new version.
-  const VERSION = '1.1';
+  const VERSION = '1.2';
   const APK_URL = 'https://github.com/serxiostudio/midi-router-pro-site/releases/download/v' + VERSION + '/MIDI-Router-Pro-v' + VERSION + '.apk';
 
   document.querySelectorAll('.js-version').forEach(el => el.textContent = VERSION);
@@ -380,7 +380,7 @@
     'features.title': 'Todo lo que hace falta entre las teclas y el sonido',
     'features.intro': 'Pensada para directos y jams rápidas: elige a dónde van las notas, en qué canal, y olvídate.',
     'f.bg.t': 'Sigue enrutando en segundo plano',
-    'f.bg.d': 'Un servicio en primer plano mantiene vivo el motor con una notificación fija y un botón Detener. Bloquea el móvil y sigue tocando.',
+    'f.bg.d': 'Un servicio en primer plano mantiene vivo el motor con una notificación fija y un botón Stop. Bloquea el móvil y sigue tocando.',
     'f.native.t': 'Motor nativo de baja latencia',
     'f.native.d': 'El MIDI pasa por la API MIDI de Android, nunca por la vista web. No se pierden notas aunque la interfaz esté ocupada.',
     'f.remap.t': 'Reasignación de canal',
@@ -419,7 +419,7 @@
     'install.s4': 'Abre la app, toca el engranaje y activa las entradas y destinos que quieras.',
     'install.s5': 'Elige un canal destino y toca. Permite las notificaciones para que el motor funcione en segundo plano.',
     'faq.q1': '¿Por qué necesita una notificación?',
-    'faq.a1': 'Android solo deja que una app siga trabajando en segundo plano si muestra una notificación fija. Esa notificación es la que mantiene tus notas fluyendo con la pantalla apagada. Pulsa Detener en ella para parar el enrutado.',
+    'faq.a1': 'Android solo deja que una app siga trabajando en segundo plano si muestra una notificación fija. Esa notificación es la que mantiene tus notas fluyendo con la pantalla apagada. Pulsa Stop en ella para parar el enrutado.',
     'faq.q2': 'En mi móvil el enrutado se para al rato',
     'faq.a2': 'Algunos fabricantes (Xiaomi, Huawei, algunos Samsung) cierran las apps en segundo plano de forma agresiva. Excluye MIDI Router Pro de la optimización de batería en los ajustes del móvil.',
     'faq.q3': '¿Funciona con Bluetooth MIDI?',
