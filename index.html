@@ -100,6 +100,9 @@
   .btn-kofi:hover { filter: brightness(1.06); }
   .btn svg { width: 20px; height: 20px; flex: none; }
   .fine { font-size: 13px; color: var(--muted); margin-top: 12px; }
+  .vt { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--green); text-decoration: none; margin-top: 6px; }
+  .vt:hover { text-decoration: underline; }
+  .vt svg { width: 15px; height: 15px; flex: none; }
 
   .hero-shot { position: relative; justify-self: center; }
   .phone {
@@ -196,6 +199,8 @@
   .spec { list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
   .spec li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--line); }
   .spec li:last-child { border-bottom: 0; }
+  .spec a.js-vt { color: var(--green); text-decoration: none; }
+  .spec a.js-vt:hover { text-decoration: underline; }
   .spec span:first-child { color: var(--muted); }
   .spec span:last-child { text-align: right; }
   .sticky { position: sticky; top: 84px; }
@@ -240,6 +245,7 @@
         </a>
       </div>
       <p class="fine"><span data-i18n="cta.fine">Android 6.0 or newer · USB OTG &amp; Bluetooth MIDI · Version</span> <span class="js-version">1.3.1</span></p>
+      <a class="vt js-vt" href="https://www.virustotal.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span data-i18n="vt.hero">Scanned on VirusTotal: no antivirus flags it</span></a>
     </div>
     <div class="hero-shot">
       <div class="phone"><img src="img/dashboard.jpg" width="540" height="1080" alt="MIDI Router Pro main screen: engine running, target channel 1, traffic monitor showing notes"></div>
@@ -333,6 +339,7 @@
             <li><span data-i18n="spec.android">Android</span><span>6.0+</span></li>
             <li><span data-i18n="spec.conn">Connections</span><span>USB · BLE</span></li>
             <li><span data-i18n="spec.price">Price</span><span data-i18n="spec.free">Free</span></li>
+            <li><span data-i18n="spec.scan">Virus scan</span><a class="js-vt" href="https://www.virustotal.com/" target="_blank" rel="noopener" data-i18n="spec.scanResult">Clean ↗</a></li>
           </ul>
           <p class="fine"><a href="https://github.com/serxiostudio/midi-router-pro-site/releases" data-i18n="side.all">All releases &amp; changelog</a></p>
         </div>
@@ -360,10 +367,13 @@
 <script>
   // Current release: update these two lines when publishing a new version.
   const VERSION = '1.3.1';
+  // SHA-256 of the APK above; the VirusTotal links point to its report.
+  const APK_SHA256 = '8efa1fb1b08535347a3e15e61e40259d4a62965ae4ebacc360073a07db4b430a';
   const APK_URL = 'https://github.com/serxiostudio/midi-router-pro-site/releases/download/v' + VERSION + '/MIDI-Router-Pro-v' + VERSION + '.apk';
 
   document.querySelectorAll('.js-version').forEach(el => el.textContent = VERSION);
   document.querySelectorAll('.js-apk').forEach(el => el.href = APK_URL);
+  document.querySelectorAll('.js-vt').forEach(el => el.href = 'https://www.virustotal.com/gui/file/' + APK_SHA256);
   document.querySelectorAll('.js-apkname').forEach(el => el.textContent = 'MIDI-Router-Pro-v' + VERSION + '.apk');
 
   const ES = {
@@ -441,6 +451,9 @@
     'side.issues': 'Informa de un fallo o sugiere una función',
     'footer.note': 'Sin relación con las marcas de hardware ni de software que aparecen.',
     'footer.license': 'Licencia',
+    'vt.hero': 'Analizada en VirusTotal: ningún antivirus la marca',
+    'spec.scan': 'Antivirus',
+    'spec.scanResult': 'Limpia ↗',
     'footer.privacy': 'Privacidad',
     'footer.oss': 'Avisos de código abierto',
     'story.label': 'Por qué existe',
