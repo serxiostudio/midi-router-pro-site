@@ -1,0 +1,61 @@
+# Once a day, add up the download counts of every APK in this repository's
+# releases and save them in data/, which the website reads:
+#   data/downloads.json          current total, shown on the site
+#   data/downloads-history.csv   one line each time the total changes
+# It only commits when the total has changed.
+name: Update download count
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: download-count
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count APK downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # --paginate prints one sum per page; add them up.
+          total=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
+            --jq '[.[].assets[] | select(.name | endswith(".apk")) | .download_count] | add // 0' \
+            | awk '{ s += $1 } END { print s + 0 }')
+          today=$(date -u +%F)
+          echo "Total APK downloads: $total"
+          mkdir -p data
+          history=data/downloads-history.csv
+          [ -f "$history" ] || echo "date,total" > "$history"
+          last=$(tail -n 1 "$history" | cut -d, -f2)
+          if [ "$last" = "$total" ]; then
+            echo "No change since the last count."
+            exit 0
+          fi
+          echo "$today,$total" >> "$history"
+          printf '{"total": %d, "updated": "%s"}\n' "$total" "$today" > data/downloads.json
+
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update download count"
+          git push
+          # Pushes made with the workflow token may not start a Pages build on their own.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" > /dev/null || echo "Could not request a Pages build."
