@@ -53,6 +53,8 @@ html = html.replace(/(\s(?:src|href)=")(?!https?:|#|\/|mailto:|\.\.\/)([^"]+)"/g
 
 // The legal page has Spanish anchors.
 html = html.replace(/legal\.html#license/g, 'legal.html#licencia').replace(/legal\.html#privacy/g, 'legal.html#privacidad').replace(/legal\.html#open-source/g, 'legal.html#codigo-abierto');
+// The manual has its own Spanish page next to this one.
+html = html.replace(/href="\.\.\/manual\.html/g, 'href="manual.html');
 
 // Language switch state.
 html = html.replace('<button type="button" data-lang="en" aria-pressed="true">', '<button type="button" data-lang="en" aria-pressed="false">');
