@@ -90,6 +90,10 @@
   "spec.scanResult": "Limpia ↗",
   "footer.privacy": "Privacidad",
   "footer.oss": "Avisos de código abierto",
+  "video.label": "Vídeo",
+  "video.title": "Míralo en 73 segundos",
+  "video.intro": "Conecta un teclado y tres sintes, y cambia de uno a otro desde la pantalla o con una tecla.",
+  "video.note": "Demostración animada; los sonidos son ilustrativos. El vídeo se carga desde YouTube solo cuando pulsas reproducir.",
   "story.label": "Por qué existe",
   "story.quote": "«Necesitaba controlar todos mis sintetizadores y samplers desde un único teclado MIDI, y poder cambiar de canal en pleno directo para pasar de un sonido a otro en el momento justo.»",
   "story.text": "MIDI Router Pro es la respuesta a ese problema. Pensada para músicos y productores: conecta tus teclados, controladores y sintes por USB o Bluetooth, elige a dónde va cada nota y céntrate en tocar."

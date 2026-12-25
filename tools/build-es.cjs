@@ -48,6 +48,12 @@ html = html.replace(/(<img class="hero-notif"[^>]*alt=")[^"]*/, '$1' + escAttr(t
 html = html.replace('"inLanguage": ["en", "es"]', '"inLanguage": "es"');
 html = html.replace(/("description": ")[^"]*(",\n  "applicationCategory")/, '$1' + t('meta.description').replace(/"/g, '\\"') + '$2');
 
+// Spanish version of the video.
+html = html.replace(/2FionWQxIwI/g, 'SftsxCYizOE').replace(/img\/video-en\.jpg/g, 'img/video-es.jpg');
+replaceOnce('"name": "Turn Your Android Phone into a MIDI Router (USB + Bluetooth)"', '"name": "Convierte tu móvil Android en un router MIDI (USB y Bluetooth)"');
+replaceOnce('"description": "Animated demo of MIDI Router Pro: connect a keyboard and three synths, then switch between them from the screen or from a key."', '"description": "Demostración animada de MIDI Router Pro: conecta un teclado y tres sintes, y cambia de uno a otro desde la pantalla o con una tecla."');
+replaceOnce('aria-label="Play the MIDI Router Pro video"', 'aria-label="Reproducir el vídeo de MIDI Router Pro"');
+
 // Relative links and images live one folder up.
 html = html.replace(/(\s(?:src|href)=")(?!https?:|#|\/|mailto:|\.\.\/)([^"]+)"/g, '$1../$2"');
 
