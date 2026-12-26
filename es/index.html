@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MIDI Router Pro — Enrutado MIDI para Android que no se detiene</title>
-<meta name="description" content="App gratuita para Android que enruta MIDI por USB y Bluetooth entre controladores y sintes, con reasignación de canal, MIDI Learn y un motor en segundo plano que sigue funcionando con la pantalla apagada.">
+<meta name="description" content="App gratuita para Android que enruta MIDI por USB y Bluetooth desde controladores a sintes físicos y a sintes virtuales del propio móvil, con reasignación de canal, MIDI Learn y un motor en segundo plano que sigue funcionando con la pantalla apagada.">
 <link rel="canonical" href="https://serxiostudio.github.io/midi-router-pro-site/es/">
 <link rel="alternate" hreflang="en" href="https://serxiostudio.github.io/midi-router-pro-site/">
 <link rel="alternate" hreflang="es" href="https://serxiostudio.github.io/midi-router-pro-site/es/">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="MIDI Router Pro">
 <meta property="og:url" content="https://serxiostudio.github.io/midi-router-pro-site/es/">
 <meta property="og:title" content="MIDI Router Pro para Android">
-<meta property="og:description" content="Conecta cualquier controlador MIDI a cualquier sinte desde tu móvil, por USB o Bluetooth. Motor nativo, funciona en segundo plano. Gratis.">
+<meta property="og:description" content="Toca sintes físicos y los sintes virtuales de tu móvil con cualquier controlador MIDI, por USB o Bluetooth. Motor nativo, funciona en segundo plano. Gratis.">
 <meta property="og:image" content="https://serxiostudio.github.io/midi-router-pro-site/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@
   "name": "MIDI Router Pro",
   "alternateName": "MIDI Router Pro for Android",
   "url": "https://serxiostudio.github.io/midi-router-pro-site/",
-  "description": "App gratuita para Android que enruta MIDI por USB y Bluetooth entre controladores y sintes, con reasignación de canal, MIDI Learn y un motor en segundo plano que sigue funcionando con la pantalla apagada.",
+  "description": "App gratuita para Android que enruta MIDI por USB y Bluetooth desde controladores a sintes físicos y a sintes virtuales del propio móvil, con reasignación de canal, MIDI Learn y un motor en segundo plano que sigue funcionando con la pantalla apagada.",
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "MIDI router",
   "operatingSystem": "Android 6.0 or later",
@@ -49,7 +49,8 @@
   ],
   "featureList": [
     "Route MIDI from USB OTG and Bluetooth LE MIDI devices",
-    "Send to several synths and apps at once",
+    "Send to several hardware synths and synth apps at once",
+    "Play virtual synths installed on the same phone or tablet",
     "Remap all input to one target channel (1-16)",
     "Switch channel from a key on your MIDI keyboard (MIDI Learn)",
     "Per-channel volume mixer (CC 7)",
@@ -314,7 +315,7 @@
     <div>
       <span class="badge" data-i18n="hero.badge">Gratis · Android · Sin anuncios</span>
       <h1 data-i18n-html="hero.title">Tu móvil se convierte en un <span class="accent">router MIDI</span>.</h1>
-      <p class="lead" data-i18n="hero.lead">Conecta un controlador y un sintetizador a tu móvil Android por USB o Bluetooth y envía las notas de uno a otro en el canal que quieras. El motor de enrutado es nativo: sigue sonando con la app en segundo plano o la pantalla apagada.</p>
+      <p class="lead" data-i18n="hero.lead">Conecta un controlador a tu móvil Android por USB o Bluetooth y toca tus sintes físicos, o los sintes virtuales instalados en el propio móvil, en el canal que quieras. El motor de enrutado es nativo: sigue sonando con la app en segundo plano o la pantalla apagada.</p>
       <div class="cta">
         <a class="btn btn-primary js-apk" data-goatcounter-click="download-apk" data-goatcounter-title="Download APK" href="https://github.com/serxiostudio/midi-router-pro-site/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
@@ -370,7 +371,7 @@
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.filter.t">Filtro SysEx y paso de clock</span></h3><p data-i18n="f.filter.d">Bloquea los mensajes de sistema exclusivo y decide si el clock MIDI llega a tus equipos.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.mixer.t">Mezclador de 16 canales</span></h3><p data-i18n="f.mixer.d">Ajusta el volumen (CC 7) de cada canal desde una sola pantalla.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.memory.t">Recuerda tu equipo</span></h3><p data-i18n="f.memory.d">Desconecta un dispositivo y vuelve a conectarlo: sus rutas vuelven solas. Guarda y comparte configuraciones completas como presets.</p></div>
-          <div class="feat"><h3><span class="led"></span><span data-i18n="f.multi.t">Una entrada, muchas salidas</span></h3><p data-i18n="f.multi.d">Envía a varios destinos a la vez, incluidas otras apps MIDI instaladas en el móvil.</p></div>
+          <div class="feat"><h3><span class="led"></span><span data-i18n="f.multi.t">Una entrada, muchas salidas</span></h3><p data-i18n="f.multi.d">Envía a varios destinos a la vez: sintes físicos y sintes virtuales del propio móvil. Sirve cualquier app que acepte MIDI de otras apps, como FluidSynth MIDI.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.offline.t">Sin conexión y privada</span></h3><p data-i18n="f.offline.d">Sin cuenta, sin anuncios, sin rastreo. Todo se queda en tu móvil y funciona sin conexión.</p></div>
         </div>
       </section>
@@ -392,7 +393,7 @@
         <div class="flow">
           <span class="node" data-i18n="how.in">Controlador</span><span class="arrow">→</span>
           <span class="node core" data-i18n="how.core">MIDI Router Pro</span><span class="arrow">→</span>
-          <span class="node" data-i18n="how.out">Sintes y apps</span>
+          <span class="node" data-i18n="how.out">Sintes físicos y virtuales</span>
         </div>
         <p class="muted" style="text-align:center;margin-top:12px" data-i18n="how.text">Filtro → learn → cambio de canal → todas las salidas activas, mensaje a mensaje.</p>
       </section>

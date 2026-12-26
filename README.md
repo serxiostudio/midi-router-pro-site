@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Your phone becomes a MIDI router.</strong><br>
-  Free Android app that routes USB and Bluetooth MIDI from your keyboards and controllers to your synths, samplers and music apps, and lets you switch channels live.
+  Free Android app that routes USB and Bluetooth MIDI from your keyboards and controllers to your hardware synths and samplers, and to the synth apps installed on the same device. Switch channels live.
 </p>
 
 <p align="center">
@@ -28,6 +28,7 @@
 Plug a MIDI keyboard and one or more synths into your Android phone, over a USB OTG adapter or Bluetooth LE MIDI. MIDI Router Pro sends everything you play to every synth you choose, on the channel you pick. Tap another channel, or press a key on your keyboard, to switch sounds in the middle of a song.
 
 - **USB and Bluetooth MIDI:** USB OTG devices, Bluetooth LE MIDI devices (found and reconnected by the app) and other MIDI apps on the phone.
+- **Virtual synths too:** play synth apps installed on the same phone or tablet, with no hardware synth needed. Any app that accepts MIDI from other apps works, such as FluidSynth MIDI.
 - **One keyboard, many synths:** send to several destinations at once and merge several keyboards.
 - **Channel remapping:** all input goes out on the target channel (1–16).
 - **Switch channels from your keyboard:** map a key to each channel (MIDI Learn). Mapped keys switch, they don't sound.
@@ -59,7 +60,7 @@ The app is closed source and distributed only from this repository and its websi
 
 ## Español
 
-**Tu móvil se convierte en un router MIDI.** App gratuita para Android que envía el MIDI de tus teclados y controladores, por USB o Bluetooth, a tus sintes, samplers y apps musicales en el canal que elijas, y te deja cambiar de canal en directo. Sigue funcionando en segundo plano con la pantalla apagada. [Descarga el APK](https://github.com/serxiostudio/midi-router-pro-site/releases/latest) · [Web](https://serxiostudio.github.io/midi-router-pro-site/)
+**Tu móvil se convierte en un router MIDI.** App gratuita para Android que envía el MIDI de tus teclados y controladores, por USB o Bluetooth, a tus sintes y samplers físicos y a los sintes virtuales instalados en el propio móvil, en el canal que elijas, y te deja cambiar de canal en directo. Sigue funcionando en segundo plano con la pantalla apagada. [Descarga el APK](https://github.com/serxiostudio/midi-router-pro-site/releases/latest) · [Web](https://serxiostudio.github.io/midi-router-pro-site/)
 
 ## License and privacy
 

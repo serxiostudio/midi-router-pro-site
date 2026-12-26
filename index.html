@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MIDI Router Pro — Android MIDI routing that keeps playing</title>
-<meta name="description" content="Free Android app that routes USB and Bluetooth MIDI between controllers and synths, with channel remapping, MIDI Learn and a background engine that keeps working with the screen off.">
+<meta name="description" content="Free Android app that routes USB and Bluetooth MIDI from controllers to hardware synths and to synth apps on the same phone, with channel remapping, MIDI Learn and a background engine that keeps working with the screen off.">
 <meta name="google-site-verification" content="SfpyA6p8VMOfcXhtkL_HjR_12VA7bEwAg8bDJt8cDME">
 <link rel="canonical" href="https://serxiostudio.github.io/midi-router-pro-site/">
 <link rel="alternate" hreflang="en" href="https://serxiostudio.github.io/midi-router-pro-site/">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="MIDI Router Pro">
 <meta property="og:url" content="https://serxiostudio.github.io/midi-router-pro-site/">
 <meta property="og:title" content="MIDI Router Pro for Android">
-<meta property="og:description" content="Route any MIDI controller to any synth from your phone, over USB or Bluetooth. Native engine, works in the background. Free.">
+<meta property="og:description" content="Play hardware synths and the synth apps on your phone from any MIDI controller, over USB or Bluetooth. Native engine, works in the background. Free.">
 <meta property="og:image" content="https://serxiostudio.github.io/midi-router-pro-site/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
   "name": "MIDI Router Pro",
   "alternateName": "MIDI Router Pro for Android",
   "url": "https://serxiostudio.github.io/midi-router-pro-site/",
-  "description": "Free Android app that routes USB and Bluetooth MIDI from keyboards and controllers to synths, samplers and apps, on a channel you choose. Channel remapping, MIDI Learn channel switching, per-channel mixer, presets and a background engine that keeps working with the screen off.",
+  "description": "Free Android app that routes USB and Bluetooth MIDI from keyboards and controllers to hardware synths, samplers and synth apps installed on the same device, on a channel you choose. Channel remapping, MIDI Learn channel switching, per-channel mixer, presets and a background engine that keeps working with the screen off.",
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "MIDI router",
   "operatingSystem": "Android 6.0 or later",
@@ -48,7 +48,8 @@
   ],
   "featureList": [
     "Route MIDI from USB OTG and Bluetooth LE MIDI devices",
-    "Send to several synths and apps at once",
+    "Send to several hardware synths and synth apps at once",
+    "Play virtual synths installed on the same phone or tablet",
     "Remap all input to one target channel (1-16)",
     "Switch channel from a key on your MIDI keyboard (MIDI Learn)",
     "Per-channel volume mixer (CC 7)",
@@ -313,7 +314,7 @@
     <div>
       <span class="badge" data-i18n="hero.badge">Free · Android · No ads</span>
       <h1 data-i18n-html="hero.title">Your phone becomes a <span class="accent">MIDI router</span>.</h1>
-      <p class="lead" data-i18n="hero.lead">Connect a controller and a synth to your Android phone over USB or Bluetooth and route notes between them on any channel. The routing engine is native, so it keeps playing with the app in the background or the screen off.</p>
+      <p class="lead" data-i18n="hero.lead">Connect a controller to your Android phone over USB or Bluetooth and play your hardware synths, or the synth apps installed on the phone itself, on any channel. The routing engine is native, so it keeps playing with the app in the background or the screen off.</p>
       <div class="cta">
         <a class="btn btn-primary js-apk" data-goatcounter-click="download-apk" data-goatcounter-title="Download APK" href="https://github.com/serxiostudio/midi-router-pro-site/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
@@ -369,7 +370,7 @@
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.filter.t">SysEx filter &amp; clock passthrough</span></h3><p data-i18n="f.filter.d">Block system exclusive messages and choose whether MIDI clock reaches your gear.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.mixer.t">16-channel mixer</span></h3><p data-i18n="f.mixer.d">Set CC 7 volume per channel from a single screen.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.memory.t">Remembers your rig</span></h3><p data-i18n="f.memory.d">Unplug a device and plug it back in: its routes come back on their own. Save and share full setups as presets.</p></div>
-          <div class="feat"><h3><span class="led"></span><span data-i18n="f.multi.t">One in, many out</span></h3><p data-i18n="f.multi.d">Broadcast to several destinations at once, including other MIDI apps installed on the phone.</p></div>
+          <div class="feat"><h3><span class="led"></span><span data-i18n="f.multi.t">One in, many out</span></h3><p data-i18n="f.multi.d">Send to several destinations at once: hardware synths and synth apps on the same phone. Any app that accepts MIDI from other apps works, such as FluidSynth MIDI.</p></div>
           <div class="feat"><h3><span class="led"></span><span data-i18n="f.offline.t">Offline and private</span></h3><p data-i18n="f.offline.d">No account, no ads, no tracking. Everything stays on your phone and works without a connection.</p></div>
         </div>
       </section>
@@ -391,7 +392,7 @@
         <div class="flow">
           <span class="node" data-i18n="how.in">Controller</span><span class="arrow">→</span>
           <span class="node core" data-i18n="how.core">MIDI Router Pro</span><span class="arrow">→</span>
-          <span class="node" data-i18n="how.out">Synths &amp; apps</span>
+          <span class="node" data-i18n="how.out">Synths &amp; synth apps</span>
         </div>
         <p class="muted" style="text-align:center;margin-top:12px" data-i18n="how.text">Filter → learn → channel remap → every active output, message by message.</p>
       </section>
