@@ -138,9 +138,10 @@
   @media (max-width: 480px) {
     .top-inner { padding: 10px 14px; gap: 9px; }
     .studio { font-size: 13px; padding-right: 9px; }
-    .brand { font-size: 14px; letter-spacing: 0; white-space: nowrap; }
-    .brand img { display: none; }
+    .brand { font-size: 14px; letter-spacing: 0; white-space: nowrap; gap: 6px; }
+    .brand img { width: 24px; height: 24px; border-radius: 6px; }
   }
+  @media (max-width: 345px) { .brand img { display: none; } }
 
   /* ---------- layout ---------- */
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }

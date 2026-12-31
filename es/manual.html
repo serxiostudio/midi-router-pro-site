@@ -46,9 +46,10 @@
   @media (max-width: 480px) {
     .top-inner { padding: 10px 14px; gap: 9px; }
     .studio { font-size: 13px; padding-right: 9px; }
-    .brand { font-size: 14px; letter-spacing: 0; white-space: nowrap; }
-    .brand img { display: none; }
+    .brand { font-size: 14px; letter-spacing: 0; white-space: nowrap; gap: 6px; }
+    .brand img { width: 24px; height: 24px; border-radius: 6px; }
   }
+  @media (max-width: 345px) { .brand img { display: none; } }
   main { max-width: 960px; margin: 0 auto; padding: 28px 20px 48px; }
   h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; margin: 10px 0 8px; letter-spacing: -.02em; }
   .lead { font-size: 18px; margin: 0; }
