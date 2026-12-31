@@ -62,6 +62,9 @@ html = html.replace(/legal\.html#license/g, 'legal.html#licencia').replace(/lega
 // The manual has its own Spanish page next to this one.
 html = html.replace(/href="\.\.\/manual\.html/g, 'href="manual.html');
 
+// The Serxio Studio home page has its own Spanish version.
+html = html.replace(/href="https:\/\/serxiostudio\.github\.io\/"/g, 'href="https://serxiostudio.github.io/es/"');
+
 // Language switch state.
 html = html.replace('<button type="button" data-lang="en" aria-pressed="true">', '<button type="button" data-lang="en" aria-pressed="false">');
 html = html.replace('<button type="button" data-lang="es" aria-pressed="false">', '<button type="button" data-lang="es" aria-pressed="true">');
